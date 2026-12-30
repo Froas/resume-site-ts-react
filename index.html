@@ -1,1 +1,257 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" type="image/svg+xml" href="/spider-solid.svg"/><link rel="icon" type="image/svg+xml" href="/spider-solid-white.svg" media="(prefers-color-scheme: dark)"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Bakhodir Saldjanov is a backend engineer building reliable APIs, cloud infrastructure, and practical software with Python, TypeScript, Docker, and AWS."/><meta property="og:title" content="Bakhodir Saldjanov — Backend Engineer"/><meta property="og:description" content="Backend engineering, APIs, and cloud infrastructure. Selected projects and professional experience."/><meta property="og:type" content="website"/><meta property="og:url" content="https://froas.dev/"/><link rel="canonical" href="https://froas.dev/"/><link rel="manifest" href="/manifest.json"/><title>Bakhodir Saldjanov — Backend Engineer</title><script defer="defer" src="/static/js/main.9acdd75d.js"></script><link href="/static/css/main.b9e4c96d.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070909">
+  <meta name="description" content="Bakhodir Saldjanov’s portfolio is under construction.">
+  <title>Under construction · froas.dev</title>
+  <link rel="canonical" href="https://froas.dev/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070909'/%3E%3Cpath fill='%2338f6c0' d='M21 3 6 18h8l-3 11 15-16h-8Z'/%3E%3C/svg%3E">
+  <style>
+    :root { color-scheme: dark; --mint: #39f6c1; --muted: #a5b2b0; --line: #202525; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #070909; color: #f5f8f7;
+      font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      margin: auto; width: min(1260px, 90%); min-height: 100vh; min-height: 100svh;
+      display: grid; grid-template-columns: minmax(0,1fr); grid-template-rows: auto 1fr auto;
+    }
+    header, footer, .brand, button, a, .links { display: flex; align-items: center; }
+    header, footer { justify-content: space-between; gap: 16px; min-height: clamp(68px, 10vh, 94px); }
+    header { border-bottom: 1px solid var(--line); }
+    .brand { gap: 10px; font-size: 24px; font-weight: 680; letter-spacing: -.035em; }
+    .brand svg { width: 23px; height: 30px; fill: var(--mint); }
+    button, a {
+      min-height: 44px; gap: 8px; color: inherit; background: none; font: inherit;
+      padding: 0; border: 0; cursor: pointer; text-decoration: none;
+    }
+    [hidden] { display: none; }
+    button:hover, a:hover { color: var(--mint); }
+    :focus-visible { outline: 2px solid var(--mint); outline-offset: 5px; border-radius: 3px; }
+    button { font-size: 14px; font-weight: 500; }
+    main {
+      text-align: center; display: flex; align-items: center; justify-content: center;
+      flex-direction: column; padding: 40px 0 clamp(42px, 8vh, 98px);
+    }
+    .scene { width: min(680px, 100vw, 80vh); overflow: hidden; display: block; }
+    h1 {
+      margin: clamp(16px, 2.8vh, 36px) 0 0; font-size: clamp(36px, 6.5vw, 88px);
+      line-height: 1.08; letter-spacing: -.032em; word-spacing: .035em; font-weight: 680; text-wrap: balance;
+    }
+    h1 span:last-child { color: var(--mint); }
+    main p { margin: 17px 0 0; color: var(--muted); font-size: clamp(16px, 1.45vw, 20px); letter-spacing: 0; text-wrap: balance; }
+    footer { font-size: 14px; border-top: 1px solid var(--line); color: var(--muted); }
+    .links { gap: 26px; }
+    .links a { gap: 5px; }
+    footer a svg { width: 14px; height: 14px; }
+    :lang(ja) h1 { font-size: clamp(29px,5.1vw,66px); letter-spacing: -.04em; }
+    :lang(ja) main p { font-size: clamp(14px,1.4vw,18px); }
+    [lang="en"] .ja, [lang="ja"] .en, #play-icon, .paused #pause-icon { display: none; }
+    .paused #play-icon { display: inline; }
+    @media (max-width: 650px) {
+      .brand { font-size: 21px; gap: 8px; }
+      .brand svg { width: 19px; }
+      main { padding: 24px 0 54px; }
+      .scene { width: min(100vw, 65vh); }
+      h1 { font-size: clamp(28px, 8.5vw, 56px); }
+      main p { margin-top: 13px; font-size: 15px; }
+      .links { gap: 18px; }
+      footer, button { font-size: 13px; }
+    }
+    @media (max-height: 580px) and (orientation: landscape) {
+      header,footer { min-height: 50px; }
+      main { padding: 12px 0; }
+      .scene { width: 64vh; }
+      h1, :lang(ja) h1 { font-size: 8vh; margin-top: 8px; }
+      main p { margin-top: 4px; font-size: 14px; }
+    }
+    #cab { animation: idle 3.6s ease-in-out infinite; }
+    #gaze { animation: glance 8s ease-in-out infinite; }
+    #eyes { transform-origin: 300px 157px; animation: blink 6s ease-in-out infinite; }
+    #sweep { animation: sweep 2.7s ease-in-out infinite alternate; }
+    .ring { transform-origin: 300px 258px; animation: ping 4s cubic-bezier(.3,.55,.45,1) infinite; }
+    .echo { animation-delay: -2s; }
+    .spark { animation: twinkle 3s ease-in-out infinite alternate; }
+    .late { animation-delay: -2.5s; }
+    @keyframes idle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+    @keyframes glance {
+      0%,12%,48%,65%,100% { transform: translateX(0); }
+      17%,39% { transform: translateX(15px); } 70%,88% { transform: translateX(-14px); }
+    }
+    @keyframes blink { 0%,25%,29%,79%,83%,100% { transform:scaleY(1); } 27%,81% { transform:scaleY(.1); } }
+    @keyframes sweep { from { transform:translateX(-42px); } to { transform:translateX(42px); } }
+    @keyframes ping { from { transform:scale(.48); opacity:0; } 24% { opacity:.7; } to { transform:scale(1.15); opacity:0; } }
+    @keyframes twinkle { from { opacity:.25; } to { opacity:1; } }
+    .paused .scene * { animation-play-state: paused !important; }
+    @media (prefers-reduced-motion: reduce) { html:not(.playing) .scene * { animation-play-state: paused !important; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <svg aria-hidden="true" viewBox="0 0 24 30"><path d="M20 0 0 17h10L4 30l20-18H14Z"/></svg>
+        froas.dev
+      </div>
+      <button hidden id="language" type="button">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        <span class="en" lang="ja">日本語</span><span class="ja" lang="en">English</span>
+      </button>
+    </header>
+    <main>
+      <svg class="scene" viewBox="0 0 600 315" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="steel">
+            <stop stop-color="#6b7474"/><stop offset=".07" stop-color="#e4e8e5"/><stop offset=".24" stop-color="#fffefa"/>
+            <stop offset=".75" stop-color="#edece6"/><stop offset=".94" stop-color="#adb4b4"/><stop offset="1" stop-color="#707c7d"/>
+          </linearGradient>
+          <linearGradient id="black" x2="0" y2="1">
+            <stop stop-color="#525e60"/><stop offset=".12" stop-color="#252d30"/><stop offset=".64" stop-color="#141819"/><stop offset="1" stop-color="#030506"/>
+          </linearGradient>
+          <linearGradient id="glass" x1=".1" x2=".8" y2="1">
+            <stop stop-color="#314045"/><stop offset=".33" stop-color="#070b0e"/><stop offset=".82" stop-color="#020505"/><stop offset="1" stop-color="#122827"/>
+          </linearGradient>
+          <linearGradient id="helmet">
+            <stop stop-color="#d36d08"/><stop offset=".1" stop-color="#ffaf11"/><stop offset=".28" stop-color="#ffdb5c"/>
+            <stop offset=".51" stop-color="#ffbd1c"/><stop offset=".85" stop-color="#ffa409"/><stop offset="1" stop-color="#b05604"/>
+          </linearGradient>
+          <linearGradient id="shine" x2="0" y2="1">
+            <stop stop-color="white" stop-opacity=".45"/><stop offset=".45" stop-color="#ffda72" stop-opacity="0"/>
+            <stop offset="1" stop-color="#bf4700" stop-opacity=".6"/>
+          </linearGradient>
+          <linearGradient id="orange">
+            <stop stop-color="#bf3b0a"/><stop offset=".32" stop-color="#ff883e"/><stop offset=".62" stop-color="#ff5e17"/><stop offset="1" stop-color="#ac2c00"/>
+          </linearGradient>
+          <radialGradient id="halo"><stop stop-color="#13ffbe" stop-opacity=".28"/><stop offset="1" stop-color="#13ffbe" stop-opacity="0"/></radialGradient>
+          <radialGradient id="shadow"><stop stop-opacity=".95"/><stop offset=".65" stop-opacity=".76"/><stop offset="1" stop-opacity="0"/></radialGradient>
+          <pattern id="grid" width="15" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#48ecbf"/></pattern>
+          <mask id="fade"><ellipse cx="300" cy="255" rx="300" ry="56" fill="url(#halo)"/></mask>
+          <pattern id="tread" width="33" height="12" patternUnits="userSpaceOnUse">
+            <path d="m-1 0 11 4v6L-1 6m35-6L23 4v6l11-4M12 4h9v7h-9z" fill="#2e3739" stroke="#485253" stroke-width=".55"/>
+          </pattern>
+          <g id="tire">
+            <rect width="37" height="81" rx="11" fill="url(#black)" stroke="#454b4b"/>
+            <rect x="2" y="4" width="33" height="74" rx="9" fill="url(#tread)"/>
+            <rect width="37" height="81" rx="11" fill="url(#black)" opacity=".52"/>
+          </g>
+          <g id="cone">
+            <ellipse cy="2" rx="39" ry="6" fill="url(#shadow)"/>
+            <rect x="-28" y="-7" width="56" height="9" rx="3" fill="#1d2326" stroke="#505955"/>
+            <path d="M-20-7-5-59Q-4-62 0-62T5-59L20-7Q0-3-20-7" fill="url(#orange)"/>
+            <path d="m-9-45 18 0 3 10q-12 2-24 0zm-6 20q15 2 30 0l3 10q-18 3-36 0z" fill="url(#steel)"/>
+            <ellipse cy="-61" rx="4" ry="1.3" fill="#a93800"/>
+          </g>
+          <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+          <path id="cross" d="M-5 0H5M0-5V5" stroke="#7bd4ba" stroke-width="1.3"/>
+        </defs>
+        <!-- Scanning floor -->
+        <ellipse cx="300" cy="174" rx="278" ry="140" fill="url(#halo)" opacity=".32"/>
+        <ellipse cx="300" cy="255" rx="300" ry="56" fill="url(#grid)" mask="url(#fade)"/>
+        <ellipse cx="300" cy="257" rx="216" ry="38" fill="url(#halo)"/>
+        <g fill="none" stroke="#2addad" stroke-width="1">
+          <ellipse class="ring" cx="300" cy="258" rx="245" ry="46"/>
+          <ellipse class="ring echo" cx="300" cy="258" rx="245" ry="46"/>
+          <ellipse cx="300" cy="258" rx="180" ry="29" stroke-dasharray="5 7" opacity=".55"/>
+        </g>
+        <ellipse cx="300" cy="257" rx="132" ry="19" fill="url(#shadow)"/>
+        <g class="spark">
+          <use href="#cross" x="134" y="122"/><use href="#cross" x="439" y="55"/>
+          <circle cx="472" cy="165" r="2.1" fill="#4be3b8"/><circle cx="184" cy="72" r="2" fill="#5fe5c1"/>
+        </g>
+        <g class="spark late">
+          <use href="#cross" x="505" y="103"/><use href="#cross" x="166" y="184"/>
+          <circle cx="98" cy="159" r="1.8" fill="#38e6b2"/><circle cx="444" cy="132" r="1.6" fill="#56deb6"/>
+        </g>
+        <use href="#cone" transform="translate(454 247) scale(.84)"/>
+        <use href="#cone" transform="translate(125 266) scale(1.1)"/>
+        <!-- Suspension and wheels -->
+        <rect x="205" y="190" width="190" height="48" rx="13" fill="url(#black)"/>
+        <use href="#tire" x="194" y="181"/><use href="#tire" x="369" y="181"/>
+        <rect x="240" y="213" width="120" height="28" rx="12" fill="url(#black)" stroke="#364548"/>
+        <path d="M258 241h84" stroke="#48ffcd" stroke-width="3" filter="url(#glow)"/>
+        <g id="cab">
+          <rect x="202" y="94" width="196" height="127" rx="36" fill="url(#steel)" stroke="#a4abab"/>
+          <rect x="216" y="117" width="168" height="80" rx="29" fill="url(#glass)" stroke="#444a4d" stroke-width="3"/>
+          <path d="M222 146q2-24 27-24h101q20 0 26 17-28-9-61-6-65 9-93 13" fill="#ebfaff" opacity=".07"/>
+          <path d="M226 140q6-14 21-14h21" fill="none" stroke="white" stroke-opacity=".32" stroke-width="2" stroke-linecap="round"/>
+          <g id="gaze">
+            <g id="eyes">
+              <g id="pair">
+                <rect x="259" y="141" width="14" height="32" rx="7"/><rect x="327" y="141" width="14" height="32" rx="7"/>
+              </g>
+              <use href="#pair" fill="#00ffb7" filter="url(#glow)"/>
+              <use href="#pair" fill="#61ffd4"/>
+            </g>
+          </g>
+          <rect x="234" y="207" width="132" height="22" rx="11" fill="url(#black)" stroke="#5c6566"/>
+          <path d="M252 218h96" stroke="#040608" stroke-width="7" stroke-linecap="round"/>
+          <g id="sweep" stroke="#37ffbe" stroke-linecap="round">
+            <path d="M293 218h14" stroke-width="6" filter="url(#glow)"/><path d="M293 218h14" stroke-width="3"/>
+          </g>
+          <!-- Hard hat -->
+          <path id="dome" d="M197 100Q206 22 300 22T403 100Z" fill="url(#helmet)" stroke="#ffcc54"/>
+          <use href="#dome" style="fill:url(#shine)"/>
+          <path d="M226 80Q236 41 269 35M374 80Q364 41 331 35" fill="none" stroke="#d27600" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+          <path d="M224 79Q234 39 268 34M376 79Q366 39 332 34" fill="none" stroke="#ffdb74" stroke-width="4" stroke-linecap="round"/>
+          <path d="M274 88 280 26Q280 17 288 17h24q8 0 8 9l6 62Z" fill="url(#helmet)" stroke="#e8910b" stroke-width="2"/>
+          <path d="M277 80 283 26Q283 20 289 20h21" stroke="#ffea99" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="m309 40-23 20h11l-6 15 23-21h-12z" fill="#252625"/>
+          <rect x="184" y="91" width="232" height="20" rx="10" fill="#713511"/>
+          <rect x="184" y="86" width="232" height="21" rx="10" fill="url(#helmet)" stroke="#ffc038"/>
+          <rect x="184" y="86" width="232" height="21" rx="10" fill="url(#shine)"/>
+          <path d="M196 90H346" stroke="#ffecad" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <h1><span class="en">Under construction</span><span class="ja">サイト制作中です</span><span>.</span></h1>
+      <p class="en">I’m building a new portfolio. See you soon!</p>
+      <p class="ja">ポートフォリオをリニューアルしています。</p>
+    </main>
+    <footer>
+      <div class="links">
+        <a href="https://github.com/Froas">GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path id="arrow" d="M3 13 13 3M4 3h9v9" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></a>
+        <a href="https://www.linkedin.com/in/bakhodirbek-saldjanov/">LinkedIn<svg viewBox="0 0 16 16" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <button hidden type="button" id="motion">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+          <path id="pause-icon" d="M2 1h3v12H2zm7 0h3v12H9z"/><path id="play-icon" d="M2 1 13 7 2 13Z"/>
+        </svg>
+        <span></span>
+      </button>
+    </footer>
+  </div>
+  <script>
+    const root = document.documentElement;
+    const language = document.getElementById('language');
+    const motion = document.getElementById('motion');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let japanese = navigator.language.startsWith('ja');
+    try {
+      const saved = localStorage.getItem('resume-language');
+      if (saved === 'en' || saved === 'jp') japanese = saved === 'jp';
+    } catch {}
+    let paused = reduced.matches;
+    function update() {
+      root.lang = japanese ? 'ja' : 'en';
+      document.title = (japanese ? 'サイト制作中' : 'Under construction') + ' · froas.dev';
+      root.classList.toggle('paused', paused);
+      root.classList.toggle('playing', !paused);
+      motion.querySelector('span').textContent = japanese
+        ? (paused ? '再生' : '一時停止')
+        : (paused ? 'Play animation' : 'Pause animation');
+    }
+    language.onclick = () => {
+      japanese = !japanese;
+      try { localStorage.setItem('resume-language', japanese ? 'jp' : 'en'); } catch {}
+      update();
+    };
+    motion.onclick = () => { paused = !paused; update(); };
+    reduced.addEventListener('change', () => { paused = reduced.matches; update(); });
+    language.hidden = motion.hidden = false;
+    update();
+  </script>
+</body>
+</html>
